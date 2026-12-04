@@ -28,4 +28,4 @@
 
 ## 📫 Contato
 - 💼 LinkedIn: [Meu perfil no LinkedIn](https://www.linkedin.com/in/nelson-/)
-- 🐙 GitHub: [Meus repositórios](mailto:snelsonafonso412@gmail.com)
+- 🐙 Email: [Me envie um email](https://mail.google.com/mail/?view=cm&fs=1&to=nelsonafonso412@gmail.com)
